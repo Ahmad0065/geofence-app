@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/bg">
+    <com.google.android.material.appbar.MaterialToolbar android:id="@+id/toolbar"
+        style="@style/Widget.MaterialComponents.Toolbar.Primary"
+        android:layout_width="match_parent" android:layout_height="?attr/actionBarSize" />
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="12dp">
+            <ImageView android:id="@+id/img" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:adjustViewBounds="true" android:background="@color/grey_bg" android:contentDescription="photo" />
+            <TextView android:id="@+id/tvInfo" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="12dp" android:textColor="@color/text" android:textSize="15sp" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnOk"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="14dp" android:text="✔ Approve (verified)" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnReject"
+                style="@style/Widget.GeoFence.Button.Outlined"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="8dp" android:text="✘ Reject and request a new photo" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnMap"
+                style="@style/Widget.MaterialComponents.Button.TextButton"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:text="View location on map" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

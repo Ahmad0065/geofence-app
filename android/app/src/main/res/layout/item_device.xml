@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/GfCard" android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:layout_marginTop="4dp" android:layout_marginBottom="4dp"
+    android:clickable="true" android:focusable="true"
+    android:foreground="?attr/selectableItemBackground">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:padding="12dp" android:gravity="center_vertical">
+
+        <TextView android:id="@+id/tvAvatar" android:layout_width="44dp" android:layout_height="44dp"
+            android:background="@drawable/bg_circle" android:gravity="center" android:textColor="@color/white"
+            android:textSize="18sp" android:textStyle="bold" />
+
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:orientation="vertical" android:layout_marginStart="12dp" android:layout_marginEnd="4dp">
+            <TextView android:id="@+id/tvName" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:textColor="@color/text" android:textSize="16sp" android:textStyle="bold"
+                android:maxLines="1" android:ellipsize="end" />
+            <TextView android:id="@+id/tvStatus" style="@style/GfChipText"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="3dp" android:background="@drawable/bg_chip" />
+            <TextView android:id="@+id/tvMeta" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="3dp" android:textColor="@color/muted" android:textSize="12sp" />
+        </LinearLayout>
+
+        <ImageButton android:id="@+id/btnLocate" android:layout_width="40dp" android:layout_height="40dp"
+            android:background="?attr/selectableItemBackgroundBorderless" android:src="@drawable/ic_locate"
+            android:contentDescription="Show on map" android:tint="@color/primary" />
+        <ImageButton android:id="@+id/btnPhoto" android:layout_width="40dp" android:layout_height="40dp"
+            android:background="?attr/selectableItemBackgroundBorderless" android:src="@drawable/ic_camera"
+            android:contentDescription="Request photo" android:tint="@color/primary" />
+        <ImageButton android:id="@+id/btnMore" android:layout_width="40dp" android:layout_height="40dp"
+            android:background="?attr/selectableItemBackgroundBorderless" android:src="@drawable/ic_more"
+            android:contentDescription="More" android:tint="@color/grey" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

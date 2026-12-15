@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/bg">
+    <com.google.android.material.appbar.MaterialToolbar android:id="@+id/toolbar"
+        style="@style/Widget.MaterialComponents.Toolbar.Primary"
+        android:layout_width="match_parent" android:layout_height="?attr/actionBarSize" />
+    <com.google.android.material.button.MaterialButtonToggleGroup android:id="@+id/kindGroup"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginStart="10dp" android:layout_marginEnd="10dp" android:layout_marginTop="10dp"
+        app:singleSelection="true" app:selectionRequired="true">
+        <com.google.android.material.button.MaterialButton android:id="@+id/kAtt" style="?attr/materialButtonOutlinedStyle"
+            android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Attendance" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/kRep" style="?attr/materialButtonOutlinedStyle"
+            android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Report" />
+    </com.google.android.material.button.MaterialButtonToggleGroup>
+    <com.google.android.material.button.MaterialButtonToggleGroup android:id="@+id/daysGroup"
+        android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="10dp"
+        app:singleSelection="true" app:selectionRequired="true">
+        <com.google.android.material.button.MaterialButton android:id="@+id/d1" style="?attr/materialButtonOutlinedStyle"
+            android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Today" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/d7" style="?attr/materialButtonOutlinedStyle"
+            android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="7 days" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/d31" style="?attr/materialButtonOutlinedStyle"
+            android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="31 days" />
+    </com.google.android.material.button.MaterialButtonToggleGroup>
+    <TextView android:id="@+id/tvEmpty" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:padding="20dp" android:gravity="center" android:textColor="@color/muted" android:text="Loading..." />
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/rv"
+        android:layout_width="match_parent" android:layout_height="match_parent"
+        android:clipToPadding="false" android:padding="8dp" />
+</LinearLayout>

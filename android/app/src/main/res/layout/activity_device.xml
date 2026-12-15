@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/bg">
+
+    <com.google.android.material.appbar.MaterialToolbar android:id="@+id/toolbar"
+        style="@style/Widget.MaterialComponents.Toolbar.Primary"
+        android:layout_width="match_parent" android:layout_height="?attr/actionBarSize" />
+
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="10dp">
+
+            <com.google.android.material.card.MaterialCardView android:id="@+id/cardStatus" style="@style/GfCard"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="4dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:padding="16dp">
+                    <TextView android:id="@+id/tvState" android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:textSize="22sp" android:textStyle="bold" />
+                    <TextView android:id="@+id/tvDetail" android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp" android:textSize="14sp" android:textColor="@color/text" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView android:id="@+id/cardRequest" style="@style/GfCard"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="4dp"
+                android:visibility="gone" app:cardBackgroundColor="@color/amber_bg">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:padding="14dp">
+                    <TextView android:id="@+id/tvRequest" android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:textColor="@color/amber" android:textStyle="bold" android:textSize="15sp" />
+                    <com.google.android.material.button.MaterialButton android:id="@+id/btnDoRequest"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp" android:text="📷 Send verification photo now" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView style="@style/GfCard"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="4dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:padding="14dp">
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:text="Today's attendance" android:textStyle="bold" android:textSize="16sp" android:textColor="@color/text" />
+                    <TextView android:id="@+id/tvToday" android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp" android:textColor="@color/muted" android:textSize="14sp"
+                        android:lineSpacingExtra="3dp" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView style="@style/GfCard"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="4dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:padding="14dp">
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:text="Camera verification" android:textStyle="bold" android:textSize="16sp" android:textColor="@color/text" />
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:layout_marginTop="8dp">
+                        <com.google.android.material.button.MaterialButton android:id="@+id/btnCheckin"
+                            android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:layout_marginEnd="4dp" android:text="Check-in" />
+                        <com.google.android.material.button.MaterialButton android:id="@+id/btnCheckout"
+                            style="@style/Widget.GeoFence.Button.Outlined"
+                            android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                            android:layout_marginStart="4dp" android:text="Check-out" />
+                    </LinearLayout>
+                    <com.google.android.material.button.MaterialButton android:id="@+id/btnLeave"
+                        style="@style/Widget.GeoFence.Button.Outlined"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp" android:text="🚪 I am going out (photo first)" />
+                    <TextView android:id="@+id/tvQueue" android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp" android:textColor="@color/amber" android:textSize="12sp" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView style="@style/GfCard"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="4dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:padding="14dp">
+                    <com.google.android.material.switchmaterial.SwitchMaterial android:id="@+id/swTrack"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:text="Live tracking" android:textStyle="bold" />
+                    <TextView android:id="@+id/tvTrackHint" android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp" android:textColor="@color/muted" android:textSize="12sp" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnSos"
+                android:layout_width="match_parent" android:layout_height="72dp" android:layout_margin="4dp"
+                android:text="🆘  SOS — I need help" android:textSize="20sp" android:textStyle="bold"
+                app:backgroundTint="@color/red" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

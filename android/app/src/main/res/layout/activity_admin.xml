@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/bg">
+
+    <com.google.android.material.appbar.MaterialToolbar android:id="@+id/toolbar"
+        style="@style/Widget.MaterialComponents.Toolbar.Primary"
+        android:layout_width="match_parent" android:layout_height="?attr/actionBarSize" />
+
+    <TextView android:id="@+id/tvBanner" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:visibility="gone" android:background="@color/amber_bg" android:textColor="@color/amber"
+        android:padding="8dp" android:textSize="13sp" />
+
+    <FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <org.osmdroid.views.MapView android:id="@+id/map"
+            android:layout_width="match_parent" android:layout_height="match_parent" />
+        <TextView android:id="@+id/tvLive" style="@style/GfChipText"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_margin="10dp" android:layout_gravity="top|start"
+            android:background="@drawable/bg_chip" android:text="● LIVE" android:textColor="@color/green" />
+        <com.google.android.material.floatingactionbutton.FloatingActionButton android:id="@+id/fabFit"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_gravity="bottom|end" android:layout_margin="12dp"
+            app:fabSize="mini" android:src="@drawable/ic_locate" android:contentDescription="Show all"
+            app:backgroundTint="@color/white" app:tint="@color/primary" />
+    </FrameLayout>
+
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/rvDevices"
+        android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+        android:clipToPadding="false" android:paddingTop="6dp" android:paddingBottom="6dp"
+        android:paddingStart="8dp" android:paddingEnd="8dp" />
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView android:id="@+id/bottomNav"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:background="@color/white" app:menu="@menu/bottom_nav"
+        app:itemIconTint="@color/primary" app:itemTextColor="@color/primary" />
+</LinearLayout>

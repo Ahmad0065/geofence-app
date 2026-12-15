@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:background="#000000">
+
+    <androidx.camera.view.PreviewView android:id="@+id/preview"
+        android:layout_width="match_parent" android:layout_height="match_parent" />
+
+    <ImageView android:id="@+id/review" android:layout_width="match_parent" android:layout_height="match_parent"
+        android:scaleType="fitCenter" android:background="#000000" android:visibility="gone"
+        android:contentDescription="photo" />
+
+    <TextView android:id="@+id/tvTitle" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_gravity="top" android:background="#99000000" android:textColor="#FFFFFF"
+        android:padding="16dp" android:textSize="16sp" android:textStyle="bold" />
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton android:id="@+id/btnShutter"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal" android:layout_marginBottom="36dp"
+        android:src="@drawable/ic_camera" app:backgroundTint="#FFFFFF" app:tint="#0B57D0"
+        app:maxImageSize="36dp" android:contentDescription="Take photo" />
+
+    <LinearLayout android:id="@+id/barReview" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_gravity="bottom" android:orientation="horizontal" android:padding="16dp"
+        android:background="#99000000" android:visibility="gone">
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnRetake"
+            style="@style/Widget.GeoFence.Button.Outlined" android:layout_width="0dp"
+            android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginEnd="6dp"
+            android:text="Retake" android:textColor="#FFFFFF" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnSend"
+            android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:layout_marginStart="6dp" android:text="✔ Send" />
+    </LinearLayout>
+
+    <ProgressBar android:id="@+id/progress" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_gravity="center" android:visibility="gone" />
+</FrameLayout>
